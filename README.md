@@ -1,50 +1,54 @@
-# 🌴 Sitio Web One Page - Agencia de Viajes
-Desarrollo de un sitio web one-page para una agencia de viajes, realizado como parte del obligatorio de la materia **Diseño Web** en la Facultad de Ingeniería – ORT Uruguay.
+<h1 align="center">Nova Viajes</h1>
 
----
+<p align="center">
+  Sitio web de una sola página para una agencia de viajes, hecho con HTML y CSS.
+</p>
 
-## 🔎 Descripción
-Este proyecto consiste en un **sitio web estático** basado en un **wireframe proporcionado por el docente**.  
-El diseño respeta la jerarquía de textos y el layout definido, con contenido coherente y acorde al tema de agencia de viajes.
+<p align="center">
+  <img src="capturas/captura-inicio.png" width="700" alt="Portada y destinos destacados">
+</p>
 
-El sitio **no es responsive** y se desarrolla **sin frameworks**, utilizando únicamente HTML y CSS.
+## Secciones
 
----
+- **Destacados:** destinos principales
+- **Oferta del mes:** paquete a Japón con tabla de precios
+- **Cotización:** formulario con validación HTML
+- **Novedades:** nuevos destinos
 
-## 💡 Funcionalidades y características
+## Capturas
 
-### 💻 Estructura y diseño
-- Ancho fijo de 1280px para contenido centrado, otros elementos ocupan el 100% del espacio disponible.  
-- Navegación mediante **anclas**.  
-- Uso obligatorio de **etiquetas semánticas** según corresponda al contenido.  
-- Optimización de clases e id, aprovechando **herencia y anidación**.  
+<p align="center">
+  <img src="capturas/captura-oferta.png" width="700" alt="Oferta del mes"><br>
+  <sub>Oferta del mes</sub>
+</p>
 
-### 🖼 Contenido visual
-- Imágenes coherentes con la temática de viajes, con atributo `alt`.  
-- Textos como contenido textual, **no imágenes**.  
-- Tipografías externas (Google Fonts), íconos y colores elegidos para mantener la coherencia formal.  
+<p align="center">
+  <img src="capturas/captura-cotizacion.png" width="700" alt="Formulario de cotización"><br>
+  <sub>Formulario de cotización</sub>
+</p>
 
-### 📋 Formulario
-- Campos obligatorios con **validación HTML**.  
-- Apariencia personalizada mediante CSS.  
+<p align="center">
+  <img src="capturas/captura-novedades.png" width="700" alt="Novedades"><br>
+  <sub>Novedades</sub>
+</p>
 
----
+## Maqueta original
 
-## ⚙️ Requisitos técnicos
-- HTML5 y CSS3.  
-- Navegación mediante anclas y seudoclases (`a`, `a:hover`).  
-- Sin frameworks ni librerías externas.  
+<details>
+  <summary>Ver el wireframe de la cátedra</summary>
+  <p align="center">
+    <img src="wireframe_page.jpg" width="500" alt="Wireframe original">
+  </p>
+</details>
 
----
+## Tecnologías
 
-## 💾 Entrega del proyecto
-- Archivo HTML principal.  
-- Archivo CSS de estilos.  
-- Carpeta con imágenes necesarias para el desarrollo del sitio.  
+<kbd>HTML</kbd> <kbd>CSS</kbd>
 
----
+## Ejecución local
 
-## 📝 Notas
-El desarrollo debe seguir los **parámetros y estándares vistos en clase**, asegurando un resultado funcional, coherente y bien estructurado.
+Clonar el repositorio y abrir `index.html` en el navegador.
 
+## Sobre el proyecto
 
+Proyecto académico de la materia Diseño Web, Universidad ORT Uruguay. Maqueta basada en un wireframe de la cátedra, con ancho fijo (no adaptable a celulares) y sin frameworks.
