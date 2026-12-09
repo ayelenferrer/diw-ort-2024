@@ -1,7 +1,7 @@
 <h1 align="center">Nova Viajes</h1>
 
 <p align="center">
-  Sitio web de una sola página para una agencia de viajes, hecho con HTML y CSS.
+  Sitio web one page para una agencia de viajes, hecho con HTML y CSS.
 </p>
 
 <p align="center">
