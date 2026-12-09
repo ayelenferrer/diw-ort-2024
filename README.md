@@ -51,4 +51,4 @@ Clonar el repositorio y abrir `index.html` en el navegador.
 
 ## Sobre el proyecto
 
-Proyecto académico de la materia Diseño Web, Universidad ORT Uruguay. Maqueta basada en un wireframe de la cátedra, con ancho fijo (no adaptable a celulares) y sin frameworks.
+Proyecto académico de la materia Diseño Web, Universidad ORT Uruguay. Maqueta basada en un wireframe de la cátedra, desarrollada sin frameworks.
